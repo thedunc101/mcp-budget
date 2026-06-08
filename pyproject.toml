@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-budget"
+version = "0.1.0"
+description = "Spending guard for AI agents — wraps any MCP server with budget limits and loop detection"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "mcp>=1.0.0",
+    "anyio>=4.0.0",
+]
+
+[project.scripts]
+mcp-budget = "mcp_budget.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["mcp_budget*"]

@@ -1,0 +1,14 @@
+{
+  "budgets": [
+    {"limit": 60, "window": "minute"},
+    {"limit": 200, "window": "session"},
+    {"limit": 1000, "window": "day"},
+    {"limit": 5000, "window": "week"},
+    {"limit": 20000, "window": "month"}
+  ],
+  "loop_threshold": 10,
+  "name_only_loop_threshold": 20,
+  "warn_at_percent": 80,
+  "log_file": "",
+  "enabled": true
+}
